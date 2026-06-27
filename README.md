@@ -1,4 +1,3 @@
-# crack_detection
 # Crack Detection Model Training & Edge Deployment
 
 This repository provides an automated pipeline for training, evaluating, and deploying deep learning models to classify concrete surfaces into two categories: **Base** (intact surface) and **Crack** (damaged surface).
